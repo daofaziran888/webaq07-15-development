@@ -1,0 +1,107 @@
+{
+  "kind": "handover-report",
+  "version": 1,
+  "generatedAt": "2026-12-12T01:11:11.200Z",
+  "batch": {
+    "schema": 1,
+    "kind": "batch-reception",
+    "batchId": "SHIFT-1212",
+    "label": "handover-batch",
+    "at": "2026-12-12T01:11:11.200Z",
+    "createdBy": "值班组",
+    "summary": {
+      "counts": {
+        "total": 2,
+        "accepted": 1,
+        "publicOnly": 1,
+        "rejected": 0
+      },
+      "accepted": [
+        "EDITION-01"
+      ],
+      "publicOnly": [
+        "EDITION-02"
+      ],
+      "rejected": [],
+      "claimable": [
+        "EDITION-01",
+        "EDITION-02"
+      ],
+      "locatable": [
+        "EDITION-01"
+      ]
+    },
+    "editions": [
+      {
+        "edition": "EDITION-01",
+        "directory": "/workspace/frontend/samples/handover-batch/EDITION-01",
+        "status": "accepted",
+        "statusLabel": "已接收（公开件与私有映射完整）",
+        "publicUsable": true,
+        "publicSafe": true,
+        "publicBrowsable": true,
+        "privateDiagnosable": true,
+        "includesPrivate": true,
+        "publicOnly": false,
+        "accepted": true,
+        "rejected": false,
+        "claimable": true,
+        "locatable": true,
+        "material": "public-and-private",
+        "materialLabel": "公开件及私有映射",
+        "missingMaps": [],
+        "receiptEdition": "EDITION-01",
+        "publicFiles": [
+          "index.html",
+          "assets/app.js"
+        ],
+        "issues": [],
+        "issueCodes": []
+      },
+      {
+        "edition": "EDITION-02",
+        "directory": "/workspace/frontend/samples/handover-batch/EDITION-02",
+        "status": "public-only",
+        "statusLabel": "部分接收（仅公开件，私有映射待补）",
+        "publicUsable": true,
+        "publicSafe": true,
+        "publicBrowsable": true,
+        "privateDiagnosable": false,
+        "includesPrivate": false,
+        "publicOnly": true,
+        "accepted": false,
+        "rejected": false,
+        "claimable": true,
+        "locatable": false,
+        "material": "public-only",
+        "materialLabel": "仅公开件（私有映射缺失）",
+        "missingMaps": [
+          "assets/app.js.map"
+        ],
+        "receiptEdition": "EDITION-02",
+        "publicFiles": [
+          "index.html",
+          "assets/app.js"
+        ],
+        "issues": [
+          "缺少私有映射：assets/app.js.map"
+        ],
+        "issueCodes": [
+          "missing-private-map"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "at": "2026-12-12T01:11:11.200Z",
+        "summary": {
+          "total": 2,
+          "accepted": 1,
+          "publicOnly": 1,
+          "rejected": 0
+        }
+      }
+    ]
+  },
+  "claims": []
+}

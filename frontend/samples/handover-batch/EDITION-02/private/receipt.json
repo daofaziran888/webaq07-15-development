@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "edition": "EDITION-02",
+  "batch": "SHIFT-1212",
+  "order": "ORDER-2026-1212",
+  "issuedAt": "2026-12-11T23:10:00.000Z",
+  "deployed": [
+    {
+      "path": "index.html",
+      "bytes": 205,
+      "sha256": "568498494491b04d9c13be76fdc4f9a58496bccaa753c53bc2977cc0467af242"
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 302,
+      "sha256": "56d44ef45bbf21439b0f089ce14f6f52bd211550a3792686b2afd0e854c5dd19"
+    }
+  ],
+  "maps": []
+}

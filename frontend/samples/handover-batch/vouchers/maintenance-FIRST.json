@@ -1,0 +1,10 @@
+{
+  "id": "VOUCHER-MAINTENANCE-1212",
+  "batchId": "SHIFT-1212",
+  "orderId": "ORDER-2026-1212",
+  "edition": "EDITION-02",
+  "role": "maintenance",
+  "holder": "维修组 周工",
+  "arrivedAt": "2026-12-11T23:42:00.000Z",
+  "note": "EDITION-02 的私有映射仍缺，EDITION-01 资料已齐。"
+}

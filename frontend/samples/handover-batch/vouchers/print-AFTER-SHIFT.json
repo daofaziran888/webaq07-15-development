@@ -1,0 +1,11 @@
+{
+  "id": "VOUCHER-PRINT-1212",
+  "batchId": "SHIFT-1212",
+  "orderId": "ORDER-2026-1212",
+  "edition": "EDITION-02",
+  "role": "print",
+  "holder": "印务组 陈师傅",
+  "arrivedAt": "2026-12-12T00:20:00.000Z",
+  "publicDirectory": "public",
+  "note": "首份网页已从正确公开目录取到，收件签据在换班后才送达。"
+}

@@ -2,9 +2,10 @@ import { createHash } from 'node:crypto'
 import { cp, lstat, mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
 import { basename, dirname, join, relative, resolve } from 'node:path'
 
-const [edition, candidate] = process.argv.slice(2)
+const [edition, candidate, ...flags] = process.argv.slice(2)
+const batch = flags.find((flag) => flag.startsWith('--batch='))?.slice('--batch='.length) || null
 if (!edition || !/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$/.test(edition)) {
-  throw new Error('用法：npm run publish-proof -- <印次编号> [交付根目录]')
+  throw new Error('用法：npm run publish-proof -- <印次编号> [交付根目录] [--batch=<批次编号>]')
 }
 const source = resolve('dist')
 const destination = resolve(candidate || 'proof-releases', edition)
@@ -50,5 +51,12 @@ for (const [paths, directory, manifest] of [[front, 'public', deployed], [maps, 
     manifest.push({ path: name, bytes: (await lstat(target)).size, sha256: createHash('sha256').update(data).digest('hex') })
   }
 }
-await writeFile(join(destination, 'private', 'receipt.json'), JSON.stringify({ edition, deployed, maps: privateMaps }, null, 2) + '\n', { flag: 'wx' })
-console.log(JSON.stringify({ edition, publicFiles: deployed.length, privateMaps: privateMaps.length, publicDirectory: join(destination, 'public') }))
+await writeFile(join(destination, 'private', 'receipt.json'), JSON.stringify({ edition, ...(batch ? { batch } : {}), deployed, maps: privateMaps }, null, 2) + '\n', { flag: 'wx' })
+console.log(JSON.stringify({
+  edition,
+  batch,
+  publicFiles: deployed.length,
+  privateMaps: privateMaps.length,
+  publicDirectory: join(destination, 'public'),
+  next: 'npm run receive-batch -- <交付根目录>',
+}))

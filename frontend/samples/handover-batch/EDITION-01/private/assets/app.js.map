@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "file": "assets/app.js",
+  "sources": [
+    "../src/edition-one.ts"
+  ],
+  "sourcesContent": [
+    "const paper = document.querySelector(\"#paper\");\nconst heading = document.createElement(\"h1\");\nheading.textContent = \"考生校样 EDITION-01\";\npaper.append(heading);\nconst note = document.createElement(\"p\");\nnote.textContent = \"第一份正式网页，程式引用回到首次领取印次。\";\npaper.append(note);\n"
+  ],
+  "names": [],
+  "mappings": "AAAA;AACA;AACA;AACA;AACA;AACA;AACA;AACA"
+}

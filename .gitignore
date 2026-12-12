@@ -95,6 +95,7 @@ desktop.ini
 
 # Local printing releases contain private debugging artifacts.
 /frontend/proof-releases/
+/frontend/samples/handover-batch/receipts/
 
 # BEGIN LOCAL BUILD EXCLUSIONS
 **/.git/**
@@ -115,6 +116,7 @@ desktop.ini
 **/.env
 **/.env.*
 /frontend/proof-releases/
+/frontend/samples/handover-batch/receipts/
 !**/.env.example
 !.env.example
 # END LOCAL BUILD EXCLUSIONS

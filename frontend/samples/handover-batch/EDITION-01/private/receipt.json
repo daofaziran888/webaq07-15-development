@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "edition": "EDITION-01",
+  "batch": "SHIFT-1212",
+  "order": "ORDER-2026-1212",
+  "issuedAt": "2026-12-11T23:10:00.000Z",
+  "deployed": [
+    {
+      "path": "index.html",
+      "bytes": 205,
+      "sha256": "744882dc923add3bb903e98779e8fc9dd1a9e05951d402b8012bed13ac8f4a09"
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 314,
+      "sha256": "cd99d544bbfec2b7c2797e97165455d8560adcb9c0c2fb84d0cf58b78d60cf9a"
+    }
+  ],
+  "maps": [
+    {
+      "path": "assets/app.js.map",
+      "bytes": 530,
+      "sha256": "12b407ae446828e561cb881f3ec6c3f04c1e827c985c3c3db0e4af0b556b1fd4"
+    }
+  ]
+}
